@@ -1,0 +1,15 @@
+{
+  "name": "blog-cms",
+  "version": "1.0.0",
+  "description": "Blog CMS \u2014 Authors, categories and posts",
+  "author": "Aariz Rafi",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
